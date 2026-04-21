@@ -1,0 +1,16 @@
+{
+  "name": "desafio-mqtt-estufa",
+  "version": "1.0.0",
+  "description": "Sistema de monitoramento de estufa com MQTT",
+  "main": "monitorEstufa.js",
+  "type": "module",
+  "scripts": {
+    "monitor": "node monitorEstufa.js",
+    "temperatura": "node sensorTemperatura.js",
+    "agua": "node sensorNivelAgua.js",
+    "incendio": "node sensorIncendio.js"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.4"
+  }
+}
